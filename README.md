@@ -10,6 +10,8 @@ Play as **Joe** or **Dana** across **four chapters**. Pick from **12 cars**, eac
 
 Unzip and run the game's `.exe`.
 
+Also on itch.io: **https://t0rxz.itch.io/south-hills-stories**
+
 ## Screenshots
 
 ![Driving by day](screenshots/m3_driving_day.png)
